@@ -1,0 +1,3 @@
+# Favorites
+
+Pin favourite clients.
